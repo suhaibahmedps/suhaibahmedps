@@ -1,0 +1,75 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Suhaib Ahmed, Computer Systems Engineering student and front-end developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A1020"/>
+      <stop offset="55%" stop-color="#0C1626"/>
+      <stop offset="100%" stop-color="#0B1B2E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 60) rotate(90) scale(260 420)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#38BDF8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="url(#bg)" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="url(#glow)"/>
+
+  <!-- status pill -->
+  <rect x="56" y="40" width="288" height="30" rx="15" fill="#38BDF8" fill-opacity="0.10" stroke="#38BDF8" stroke-opacity="0.45"/>
+  <circle cx="74" cy="55" r="4" fill="#38BDF8"/>
+  <text x="88" y="60" class="mono" font-size="13" letter-spacing="1.5" fill="#7DD3FC">COMPUTER SYSTEMS ENGINEERING</text>
+
+  <!-- name and role -->
+  <text x="56" y="150" class="sans" font-size="58" font-weight="700" fill="#F8FAFC">Suhaib Ahmed</text>
+  <text x="58" y="188" class="sans" font-size="21" fill="#94A3B8">Front-End Developer · JavaScript, Java, C++</text>
+
+  <!-- chips -->
+  <g class="mono" font-size="14" fill="#BAE6FD">
+    <rect x="58" y="216" width="66" height="30" rx="8" fill="#38BDF8" fill-opacity="0.08" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <text x="72" y="236">React</text>
+    <rect x="134" y="216" width="106" height="30" rx="8" fill="#38BDF8" fill-opacity="0.08" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <text x="148" y="236">JavaScript</text>
+    <rect x="250" y="216" width="60" height="30" rx="8" fill="#38BDF8" fill-opacity="0.08" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <text x="264" y="236">Java</text>
+    <rect x="320" y="216" width="56" height="30" rx="8" fill="#38BDF8" fill-opacity="0.08" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <text x="334" y="236">C++</text>
+    <rect x="386" y="216" width="52" height="30" rx="8" fill="#38BDF8" fill-opacity="0.08" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <text x="400" y="236">Git</text>
+  </g>
+
+  <!-- terminal card -->
+  <rect x="700" y="48" width="444" height="224" rx="14" fill="#08111F" stroke="#1E3A5F"/>
+  <rect x="700" y="48" width="444" height="34" rx="14" fill="#0D1B2E"/>
+  <rect x="700" y="68" width="444" height="14" fill="#0D1B2E"/>
+  <circle cx="724" cy="65" r="5" fill="#F87171"/>
+  <circle cx="742" cy="65" r="5" fill="#FBBF24"/>
+  <circle cx="760" cy="65" r="5" fill="#34D399"/>
+  <text x="1120" y="70" class="mono" font-size="12" fill="#64748B" text-anchor="end">suhaib.js</text>
+  <g class="mono" font-size="15">
+    <text x="724" y="112" fill="#64748B">const</text>
+    <text x="772" y="112" fill="#7DD3FC">suhaib</text>
+    <text x="836" y="112" fill="#64748B">= {</text>
+    <text x="736" y="140" fill="#93C5FD">role</text>
+    <text x="784" y="140" fill="#64748B">:</text>
+    <text x="800" y="140" fill="#86EFAC">"CSE student"</text>
+    <text x="736" y="168" fill="#93C5FD">focus</text>
+    <text x="792" y="168" fill="#64748B">:</text>
+    <text x="808" y="168" fill="#86EFAC">"front-end"</text>
+    <text x="736" y="196" fill="#93C5FD">learning</text>
+    <text x="816" y="196" fill="#64748B">: [</text>
+    <text x="840" y="196" fill="#86EFAC">"React"</text>
+    <text x="908" y="196" fill="#64748B">,</text>
+    <text x="920" y="196" fill="#86EFAC">"APIs"</text>
+    <text x="976" y="196" fill="#64748B">],</text>
+    <text x="724" y="224" fill="#64748B">};</text>
+    <text x="724" y="252" fill="#38BDF8">▌</text>
+  </g>
+</svg>
