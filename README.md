@@ -4,8 +4,8 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/suhaib-ahmed-6698a433b/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/salrb5345-bit?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Repositories" /></a>
-  <img src="https://komarev.com/ghpvc/?username=salrb5345-bit&label=VISITORS&color=38BDF8&style=for-the-badge" alt="Profile views" />
+  <a href="https://github.com/suhaibahmedps?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Repositories" /></a>
+  <img src="https://komarev.com/ghpvc/?username=suhaibahmedps&label=VISITORS&color=38BDF8&style=for-the-badge" alt="Profile views" />
 </p>
 
 
