@@ -9,6 +9,10 @@
 </p>
 
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Computer+Systems+Engineering+student;Front-end+developer+in+progress;Learning+React+and+APIs" alt="Computer Systems Engineering student, front-end developer in progress, learning React and APIs" />
+</p>
+
 ## 👋 About me
 
 - Computer Systems Engineering student at Palestine Technical College, 2023 to 2028
